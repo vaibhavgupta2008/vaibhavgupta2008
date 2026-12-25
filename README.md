@@ -18,7 +18,7 @@ I'm **Vaibhav Gupta**, a Computer Science Engineering student focused on **Softw
 | :--- | :--- | :--- | :--- |
 | **Living ASCII Studio** | HTML5 Canvas · Vanilla JS · CSS3 | Turns photos and videos into interactive 60 FPS ASCII art wallpapers — 100% client-side, zero dependencies, MIT licensed. | [Live Demo](https://vaibhavgupta2008.github.io/living-ascii-studio/) · [Repo](https://github.com/vaibhavgupta2008/living-ascii-studio) |
 | **SafeRoute AI** | AI / Route Planning | Smart India Hackathon 2026 submission (*Idea ID: 140875*) — intelligent & risk-aware route planning. Led **Team CORETECH**. | [LinkedIn Post](https://www.linkedin.com/in/vaibhavgupta2008/) |
-| **Restaurant Management & POS** | Python · Tkinter | Desktop billing system with real-time menu search, dynamic cart, percentage/fixed discounts, 5% GST, and formatted `.txt` receipt export. | [Repo](https://github.com/vaibhavgupta2008/Restaurant-management-system-by-VAIBHAV-GUPTA-) |
+| **Restaurant Management & POS** | Python · Tkinter | Desktop billing system with real-time menu search, dynamic cart, percentage/fixed discounts, 5% GST, and formatted `.txt` receipt export. | [Repo](https://github.com/vaibhavgupta2008/restaurant-pos-billing) |
 
 ---
 
