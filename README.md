@@ -58,6 +58,10 @@ I'm **Vaibhav Gupta**, a Computer Science Engineering student focused on **Softw
 ### Connect
 
 <p>
+  <a href="https://vaibhavgupta2008.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-vaibhavgupta2008.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/vaibhavgupta2008/">
     <img src="https://img.shields.io/badge/LinkedIn-vaibhavgupta2008-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
